@@ -1,0 +1,3 @@
+It's currently mostly clear with a temperature of 33 degrees Fahrenheit and wind speed of 11 mph.
+
+Would you like to know the weather forecast for the next few days?
