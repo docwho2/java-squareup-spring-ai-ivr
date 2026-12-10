@@ -13,7 +13,7 @@
 {
 "name": "Workflow Run",
 "type": "github",
-"buildName": "Run Tests #431",
-"buildUrl": "https://github.com/docwho2/java-squareup-spring-ai-ivr/actions/runs/48492072413"
+"buildName": "CDK and SAM Deployment #769",
+"buildUrl": "https://github.com/docwho2/java-squareup-spring-ai-ivr/actions/runs/48580759578"
 }
 ]
