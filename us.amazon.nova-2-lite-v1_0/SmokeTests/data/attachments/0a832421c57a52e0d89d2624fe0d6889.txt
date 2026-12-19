@@ -1,0 +1,3 @@
+It's currently cloudy at the store with a temperature of 39 degrees Fahrenheit and wind speeds of 20 mph.
+
+Would you like to know the weather forecast for the next few days or check our current store hours?
