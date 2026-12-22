@@ -1,0 +1,5 @@
+It's currently cloudy at the store with a temperature of 34 degrees Fahrenheit and a light wind of 2.5 miles per hour.
+
+The forecast shows snow today and tomorrow, with colder temperatures moving in. 
+
+Would you like to know today's store hours or anything else?
